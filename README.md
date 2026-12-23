@@ -2,7 +2,7 @@
 
 Jogo web de ação top-down em HTML, CSS e JavaScript, feito por **Victor Cappellesso**.
 
-**Versão atual: 1.000420**
+**Versão atual: 1.000500**
 
 ## Como jogar
 
@@ -10,7 +10,7 @@ Jogo web de ação top-down em HTML, CSS e JavaScript, feito por **Victor Cappel
 2. Abra a pasta `Cappe-in-MiamiWeb`.
 3. Dê duplo clique em `index.html`.
 
-Não precisa instalar nada para jogar sozinho, História, treino e modos locais. Recursos online, ranking e save em nuvem precisam do servidor do jogo.
+Não precisa instalar nada. Solo, História, treino, modos locais e multiplayer local (2 jogadores no mesmo PC) funcionam direto no navegador, sem internet.
 
 ## O jogo
 
@@ -21,7 +21,7 @@ Não precisa instalar nada para jogar sozinho, História, treino e modos locais.
 - **32 máscaras** (4 fileiras de 8), cada uma com habilidade própria.
 - Escolha de 3 armas básicas no começo da fase: Punhos, Taco ou Pistola.
 - Skin Grêmio “Tricolor”.
-- Modos de jogo, treino, Boss Rush, Novo Jogo+, desafio diário e co-op.
+- Modos de jogo normais em no máximo 5 fileiras: Campanha, Horda, Boss Rush, Sobrevivência, Arcade, Contrarrelógio, Assassino, Limpeza, Treino, Roleta, Invasão, Diário e Personalizado, além de Novo Jogo+ e multiplayer local.
 - Diário com centenas de entradas.
 - **12 idiomas**.
 
@@ -36,8 +36,7 @@ O jogo foi otimizado para rodar também em PC fraco, sem placa de vídeo, e em i
 - Padrão inicial: **MUITO BAIXO**, com resolução normal.
 - Qualidades: **MUITO ALTO, ALTO, MÉDIO, BAIXO e MUITO BAIXO**.
 - Modo automático mirando 60 FPS.
-- Configurações completas de gráficos, upscale, FPS, efeitos, luz, tela e cor.
-- Recursos estilo DLSS, FSR e XeSS são aproximações feitas para a web, não tecnologias nativas da NVIDIA, AMD ou Intel.
+- Configurações completas de gráficos, resolução, FPS, efeitos, luz, tela e cor.
 - Mapas, idiomas e artes pesadas carregam só quando necessários.
 - ZIP atual com cerca de **8,8 MB**.
 
@@ -45,7 +44,7 @@ Se o jogo travar, deixe o gráfico em **MUITO BAIXO** ou use o automático. Para
 
 ## Controles
 
-Teclado, mouse, toque no celular e controle são suportados. Teclas e botões podem ser remapeados nas opções. No começo da fase, escolha a arma básica e avance limpando as salas, abrindo portas, quebrando vidros e derrotando os inimigos e chefes.
+Teclado, mouse e controle são suportados (PC). Teclas e botões podem ser remapeados nas opções. No começo da fase, escolha a arma básica e avance limpando as salas, abrindo portas, quebrando vidros e derrotando os inimigos e chefes.
 
 ## Save
 
@@ -60,15 +59,9 @@ Cappe-in-MiamiWeb/
 ├── css/
 ├── js/
 ├── fonts/
-├── server/
-├── docs/
 ├── extras-opcionais/
 └── VERSION.txt
 ```
-
-## Servidor
-
-A pasta `server/` traz o servidor do jogo para recursos online. Publicar na internet exige servidor, domínio e certificado próprios.
 
 ## Créditos
 
